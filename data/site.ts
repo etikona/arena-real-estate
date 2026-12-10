@@ -9,7 +9,7 @@ export const site = {
   whatsapp: "38344155700",
   email: "", // not supplied yet — hidden while empty
   address: "Rruga \u201cRexhep Luci\u201d Nr. 47, 10000 Prishtinë, Kosovë",
-  facebook: "https://www.facebook.com/arianitirealestate",
+  facebook: "https://www.facebook.com/Arenarealestate",
   url: "https://arena-real-estate.vercel.app",
   map: "https://www.google.com/maps?q=Rruga+Rexhep+Luci+47+Prishtina&output=embed",
 };
@@ -112,7 +112,7 @@ const sq = {
   },
   about: {
     title: "Zyra jonë është në Rrugën Rexhep Luci — në zemër të qytetit.",
-    body: "Arianiti Real Estate ndihmon familje, profesionistë dhe biznese të gjejnë banesa e hapësira komerciale në Prishtinë. Punojmë drejtpërdrejt: një telefonatë ose mesazh, dhe ju dërgojmë opsionet që i përshtaten buxhetit dhe lagjes që kërkoni.",
+    body: "Arena Real Estate ndihmon familje, profesionistë dhe biznese të gjejnë banesa e hapësira komerciale në Prishtinë. Punojmë drejtpërdrejt: një telefonatë ose mesazh, dhe ju dërgojmë opsionet që i përshtaten buxhetit dhe lagjes që kërkoni.",
     points: [
       "Banesa me qira dhe në shitje",
       "Zyre dhe lokale afariste",
@@ -154,7 +154,7 @@ const sq = {
     rights: "Të gjitha të drejtat e rezervuara.",
     top: "Kthehu lart",
   },
-  wa: "Përshëndetje Arianiti Real Estate, po kërkoj një pronë.",
+  wa: "Përshëndetje Arena Real Estate, po kërkoj një pronë.",
 };
 const en: typeof sq = {
   nav: {
@@ -196,7 +196,7 @@ const en: typeof sq = {
   },
   about: {
     title: "Our office is on Rexhep Luci Street, in the heart of the city.",
-    body: "Arianiti Real Estate helps families, professionals and businesses find apartments and commercial spaces in Pristina. We work directly: one call or message, and we send you options that fit your budget and the neighbourhood you want.",
+    body: "Arena Real Estate helps families, professionals and businesses find apartments and commercial spaces in Pristina. We work directly: one call or message, and we send you options that fit your budget and the neighbourhood you want.",
     points: [
       "Apartments to rent and buy",
       "Offices and retail units",
@@ -238,7 +238,7 @@ const en: typeof sq = {
     rights: "All rights reserved.",
     top: "Back to top",
   },
-  wa: "Hello Arianiti Real Estate, I'm looking for a property.",
+  wa: "Hello Arena Real Estate, I'm looking for a property.",
 };
 export const dict = { sq, en };
 export const wa = (msg: string) =>
